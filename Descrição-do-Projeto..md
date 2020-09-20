@@ -11,7 +11,9 @@ ChromeDriver 85.0.4183.87: Para comunicação do selenium com o chrome.
 
 PASTAS:
 Para visualizar e executar os testes é preciso acessar a pasta: 
+
 src -> test -> Teste-> InformacoesUsuarioTest
+
 Na classe InformacoesUsuarioTest se encontram os testes do projeto.
 
 
