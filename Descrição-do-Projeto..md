@@ -4,6 +4,7 @@ Maven: Como gerenciador das dependências.
 
 Utilizei as bibliotecas:
 Junit 4.2 para estruturar os testes
+
 Selenium 3.6
 
 ChromeDriver 85.0.4183.87: Para comunicação do selenium com o chrome.
